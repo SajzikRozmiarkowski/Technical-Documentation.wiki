@@ -8,10 +8,12 @@ Here is my text.
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information. |
 
-
+![unnamed](https://github.com/user-attachments/assets/f34eb1a0-87d4-4f5e-8f39-265a6c55c224)
 
 ## Heading 2
 
 ### Heading 3
 
 Welcome to the Technical-Documentation wiki!
+
+[damianrozmiarkowski@gmail.com](mailto:damianrozmiarkowski@gmail.com)
