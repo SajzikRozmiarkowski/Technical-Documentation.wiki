@@ -10,7 +10,6 @@ In this article, you will learn how to quickly and easily create bitexts (parall
 
 1. The process is started by uploading the source files and choosing the following options:
 ![align1](https://github.com/user-attachments/assets/14a7d8c9-203f-47f9-a3c9-ad012056c697)
-
 2. After the process is started, the analysis of the input files is performed to create XLF files in the back-end that are used for alignment.
 3. Once the alignment has been performed, the output files are created which are downloadable in the XTM Cloud UI:
 ![align2](https://github.com/user-attachments/assets/4f4420f1-029c-41c7-9baa-9f20c967f21c)
