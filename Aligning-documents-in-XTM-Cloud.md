@@ -1,10 +1,20 @@
+# Table of Contents
+1. [Introduction](#Introduction)
+2. [Learn how to align documents in XTM Cloud](#Learn-how-to-align-documents-in-XTM-Cloud)
+3. [Aligning process](#Aligning-process)
+4. [Instructions](#Instructions)
+5. [Prerequisites](#Prerequisites)
+6. [Steps](#Steps)
+7. [Result](#Result)
+8. [Additional information](#Additional-information)
+
 # Introduction
 
-Aligning involves pairing source file segments (untranslated) with target file segments (the source file translations). During the aligning process, the output XLSX file, containing segments pairs, is created. After small modifications (deleting the appropriate columns and rows in the file), the output file can be used as translation memory and be imported into XTM Cloud.
+**Aligning** involves pairing source file segments (untranslated) with target file segments (the source file translations). During the aligning process, the output XLSX file, containing segments pairs, is created. After small modifications (deleting the appropriate columns and rows in the file), the output file can be used as translation memory and be imported into XTM Cloud.
 
 ## Learn how to align documents in XTM Cloud
 
-In this article, you will learn how to quickly and easily create bitexts (parallel texts) from your previously translated documents, in XTM Cloud. The bitext contains a source document and its translation aligned at the segment level. The bitext can then be uploaded as translation memory into XTM Cloud for use in future projects. 
+In this article, you will learn how to quickly and easily **create bitexts** (parallel texts) from your previously translated documents, in XTM Cloud. The bitext contains a source document and its translation aligned at the segment level. The bitext can then be uploaded as translation memory into XTM Cloud for use in future projects. 
 
 ### Aligning process
 
