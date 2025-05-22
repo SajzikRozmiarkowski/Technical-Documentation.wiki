@@ -22,7 +22,8 @@ There are a couple of prerequisites you have to meet before you will be able to 
 
 1. First of all, as a user, you need to have the **Project Manager** role with the **Align** right enabled in the user's settings.
 2. Secondly, Not all language combinations that can be selected from the Source language and Target language dropdowns will work in this case. See a complete list of languages which are supported by the Align feature: [Supported  ALIGN list.txt](https://github.com/user-attachments/files/20383380/Supported.ALIGN.list.txt). If needed, the languages within each combination can be inverted.
-3. Lastly, the files which are to be aligned should be of the same format (e.g. if this is a DOCX file, both files should be DOCX, etc.). 
+4. Thirdly, the files which are to be aligned should be of the same format (e.g. if this is a DOCX file, both files should be DOCX, etc.). 
+3. Lastly, XTM Align is not available on freelance XTM Cloud and group accounts. You need align access rights to use these features!
 
 ## Steps
 1. Log into **XTM Cloud**.
@@ -40,3 +41,11 @@ There are a couple of prerequisites you have to meet before you will be able to 
 That is it! You have successfully aligned documents in XTM Cloud, Once you download the file, you should obtain a ZIP file that always contains two Excel files:
 * **Aligned.xlsx** contains all aligned segments;
 * **Aligned.90+.xlsx** file only contains the segments with a match probability value that is higher than 90%.
+
+See a sample file:
+[Align project-2025-05-22.zip](https://github.com/user-attachments/files/20384018/Align.project-2025-05-22.zip)
+
+
+# Additional information
+
+Keep in mind that the alignment process might take some time when the glossaries are generated for the first time. It depends on the size of the documents. If no bilingual dictionaries exist in XTM Cloud, the process is slower.
