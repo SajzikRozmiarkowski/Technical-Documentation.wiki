@@ -6,7 +6,7 @@ Aligning involves pairing source file segments (untranslated) with target file s
 
 In this article, you will learn how to quickly and easily create bitexts (parallel texts) from your previously translated documents, in XTM Cloud. The bitext contains a source document and its translation aligned at the segment level. The bitext can then be uploaded as translation memory into XTM Cloud for use in future projects. 
 
-### Aligning process - specifics
+### Aligning process
 
 1. The process is started by uploading the source files and choosing the following options:
 ![align1](https://github.com/user-attachments/assets/14a7d8c9-203f-47f9-a3c9-ad012056c697)
