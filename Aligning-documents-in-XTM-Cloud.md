@@ -22,8 +22,7 @@ In this article, you will learn how to quickly and easily create bitexts (parall
 There are a couple of prerequisites you have to meet before you will be able to align documents in XTM Cloud:
 
 1. First of all, as a user, you need to have the **Project Manager** role with the **Align** right enabled in the user's settings.
-2. Secondly, Not all language combinations that can be selected from the Source language and Target language dropdowns will work in this case. See a complete list of languages which are supported by the Align feature, below. If needed, the languages within each combination can be inverted.
-[Supported  ALIGN list.txt](https://github.com/user-attachments/files/20383380/Supported.ALIGN.list.txt).
+2. Secondly, Not all language combinations that can be selected from the Source language and Target language dropdowns will work in this case. See a complete list of languages which are supported by the Align feature: [Supported  ALIGN list.txt](https://github.com/user-attachments/files/20383380/Supported.ALIGN.list.txt). If needed, the languages within each combination can be inverted.
 3. Lastly, the files which are to be aligned should be of the same format (e.g. if this is a DOCX file, both files should be DOCX, etc.). 
 
 ## Steps
