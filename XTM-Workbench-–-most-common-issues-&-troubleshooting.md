@@ -43,7 +43,9 @@ If the above is not the case, we suggest that you check if you are using the lat
 ## After you open XTM Workbench for the affected project, you see the "INITIALIZATION_ERROR" message
 ![Untitled31](https://github.com/user-attachments/assets/f2861438-8b0e-4b11-b24e-f6f6982d090e)
 You will also encounter a problem with target file generation in **Project editor → Files**. The error will be labeled “Empty document manager“:
+
 ![Untitled32](https://github.com/user-attachments/assets/484dfdc4-7751-41aa-8820-6f73bf5bbf8b)
+
 This issue stems from "deserialization" of file headers in the XTM Cloud back-end.
 
 **Solution:** There are two solutions to this problem:
