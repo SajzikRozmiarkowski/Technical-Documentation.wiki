@@ -1,7 +1,7 @@
 # Table of Contents
-1. [Heading 1](#Heading-1)
-2. [Heading 2](#Heading-2)
-3. [Heading 3](#Heading-3)
+1. [Introduction - Paragraph vs. sentence](#Introduction---Paragraph-vs.-sentence)
+2. [How to merge/unmerge segments?](#How-to-merge/unmerge-segments?)
+3. [Repetitions](#Repetitions)
 
 # Introduction - Paragraph vs. sentence
 1. It is only possible to merge or split segments between sentences that are in the same paragraph in a source file. In XTM Workbench, such segments are separated by the **intermittent line**:
