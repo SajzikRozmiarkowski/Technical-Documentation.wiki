@@ -24,15 +24,18 @@ Generally, there are a few issues involving WebSockets. Below are the most commo
 The **JSERROR** (or JavaScript Error) is usually an issue with a user'’s browser but it might sometimes also be caused by an XTM Cloud front-end bug. To be certain, though, proper investigation is required. As a user, you can help the XTM International Support team by providing the relevant information, to speed up issue resolution.
 
 The error in the browser developer tools usually points to some JavaScript files, indicating that required properties cannot be read. A blank screen might then be displayed instead of the Workbench application, as in the example below:
+
 ![Untitled59](https://github.com/user-attachments/assets/61472ba3-0f92-46a4-b9e1-6ca1488f800e)
 
 Browser developer tools - the Console section:
+
 ![Untitled60](https://github.com/user-attachments/assets/e2bf1bad-909b-448f-922e-010886df968e)
 
 ## NO_BROWSER_PING
 The **NO_BROWSER_PING** issue occurs when the XTM Cloud application cannot ping the browser anymore, which leads to the WebSockets disconnection. This is usually a user-end issue, and the connection between the browser and XTM Workbench can be blocked by, for example, some software.
 
 Below is the XTM Workbench window with the browser developer tools errors: the _Console_ section:
+
 ![Untitled61](https://github.com/user-attachments/assets/72a6f18c-3b13-4885-9c7b-53d0efff4a87)
 
 # Good to know!
