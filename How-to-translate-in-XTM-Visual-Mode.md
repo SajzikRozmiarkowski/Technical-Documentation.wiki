@@ -1,7 +1,10 @@
 # Table of Contents
 1. [Introduction](#Introduction)
-2. [Heading 2](#Heading-2)
-3. [Heading 3](#Heading-3)
+2. [Supported formats](#Supported-formats)
+3. [Instructions](#Instructions)
+4. [Match-based text highlighting](#Match-based-text-highlighting)
+5. [Visual mode preview](#Visual-mode-preview)
+6. [Good to know!](#Good-to-know!)
 
 # Introduction
 The purpose of XTM Visual mode is to generate and display a preview of the source and target file so that the Linguist can click on the text in the preview and enter a translation in the relevant target segment. The target preview is immediately updated with the translation. This enables the Linguist to see the full context of the translation as they are working on it.
