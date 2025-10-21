@@ -4,7 +4,7 @@ A _Calculator App_ on your mobile device performs basic and advanced mathematica
 
 ## How to perform addition using the _Calculator App_
 
-`Let's assume, you want to sum up the price of the coffee () and the price of a sandwich (). To perform **addition** using the _Calculator App_, take the steps below`:
+Let's assume, you want to sum up the price of the coffee () and the price of a sandwich (). To perform **addition** using the _Calculator App_, take the steps below:
 
 1. First of all, turn on the app, by clicking on it on your mobile device.
 2. Next, click on the number adequate to the coffee price (1).
