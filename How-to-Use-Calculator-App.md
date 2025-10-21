@@ -6,7 +6,7 @@ These apps provide a convenient and accurate digital tool for different tasks, r
 
 ## How to perform addition using the _Calculator App_
 
-Let's assume, you want to sum up the price of the coffee () and the price of a sandwich (). To perform **addition** using the _Calculator App_, take the steps below:
+Let's assume, you want to sum up the price of the coffee ($1) and the price of a sandwich ($2). To perform **addition** using the _Calculator App_, take the steps below:
 
 1. First of all, turn on the app, by clicking on it on your mobile device.
 2. Next, click on the number adequate to the coffee price (1).
