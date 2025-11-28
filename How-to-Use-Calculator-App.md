@@ -1,8 +1,12 @@
 ## What is the _Calculator App_ used for?
 
-A _Calculator App_ on your mobile device performs basic and advanced mathematical calculations, such as addition, subtraction, multiplication, and division. It can also handle more complex functions like trigonometry, logarithms, and exponents, and may include features for unit conversions, date calculations, and graphing. 
+A _Calculator App_ on your mobile device allows you to perform basic and advanced mathematical calculations, such as:
+* adding,
+* subtracting, 
+* multiplying,
+* dividing.
 
-These apps provide a convenient and accurate digital tool for different tasks, ranging from everyday use, like budgeting, to more complex academic and professional work.
+You can also perform more complex functions like trigonometry, logarithms, and exponents, and the application includes features such as: unit conversions, date calculations, and graphing. 
 
 ## How to perform addition using the _Calculator App_
 
